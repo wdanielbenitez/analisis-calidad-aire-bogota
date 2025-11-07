@@ -1,0 +1,7 @@
+bash>
+
+pip install pandas
+pip install glob
+pip install os
+pip install matplotlib.pyplot
+pip install seaborn
